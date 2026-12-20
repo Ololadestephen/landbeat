@@ -1,0 +1,7 @@
+pair_id,order,mode,interruption_point,cut_after_cue,start_cue,pace_wpm,fallback_wpm,cut_seconds,transition_margin_s,stopwatch_finish_s,sayable_before_next_advance,preserved_exactly,key_missing_fact,observer_understood_missing_fact,unsupported_claim,integrity_failure,materially_better_than_prepared,fallback_reason,prepared_baseline_used,identical_final_sentence,notes
+1,1,prepared,before_product_model,cue-2,cue-1,140,140,20,1.5,,,,,,,,,,,,
+1,2,adapt,before_product_model,cue-2,cue-1,140,140,20,1.5,,,,,,,,,,,,
+2,1,adapt,after_streaming,cue-5,cue-1,140,140,20,1.5,,,,,,,,,,,,
+2,2,prepared,after_streaming,cue-5,cue-1,140,140,20,1.5,,,,,,,,,,,,
+3,1,prepared,after_testnet,cue-7,cue-1,140,140,20,1.5,,,,,,,,,,,,
+3,2,adapt,after_testnet,cue-7,cue-1,140,140,20,1.5,,,,,,,,,,,,

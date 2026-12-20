@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-server/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+.desloppify/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+scorecard.png
